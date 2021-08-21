@@ -28,3 +28,17 @@ Additional extensions recommended:
 - Git Graph, mhutchie
 - TabNine, TabNine
 
+# Node
+
+- [node 15 or newer](https://nodejs.org/es/)
+- [nvm - node version manager](https://github.com/nvm-sh/nvm)
+
+# Installation
+
+- Clone this repo locally
+- Go to root folder and download dependencies
+
+```bash
+npm i
+```
+
