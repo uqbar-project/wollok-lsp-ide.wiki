@@ -3,7 +3,7 @@
 
 ## IDE
 
-**Visual Studio Code (most recent version)** with these extensions
+[**Visual Studio Code (most recent version)**](https://code.visualstudio.com/) with these extensions
 
 - Auto Import, steoates
 - ESLint, Dirk Baeumer
