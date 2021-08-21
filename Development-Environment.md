@@ -33,6 +33,19 @@ Additional extensions recommended:
 - [node 15 or newer](https://nodejs.org/es/)
 - [nvm - node version manager](https://github.com/nvm-sh/nvm)
 
+Make sure you are using the right version of node by running this command:
+
+```bash
+nvm use
+```
+
+This should show something like:
+
+```bash
+Found '/home/.../wollok-linter/.nvmrc' with version <v15.4.0>
+Now using node v15.4.0 (npm v7.0.15)
+```
+
 # Installation
 
 - Clone this repo locally
