@@ -8,6 +8,7 @@
 - Auto Import, steoates
 - ESLint, Dirk Baeumer
 - Import Cost, Wix
+- Move TS, tnrich
 
 Must confirm which of these extension should we use:
 
