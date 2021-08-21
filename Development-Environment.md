@@ -29,7 +29,7 @@ Additional extensions recommended:
 - Git Graph, mhutchie
 - TabNine, TabNine
 
-# Node
+## Node
 
 - [node 15 or newer](https://nodejs.org/es/)
 - [nvm - node version manager](https://github.com/nvm-sh/nvm)
@@ -47,7 +47,7 @@ Found '/home/.../wollok-linter/.nvmrc' with version <v15.4.0>
 Now using node v15.4.0 (npm v7.0.15)
 ```
 
-# Installation
+## Project
 
 - Clone this repo locally
 - Go to root folder and download dependencies
@@ -55,4 +55,10 @@ Now using node v15.4.0 (npm v7.0.15)
 ```bash
 npm i
 ```
+
+## Running linter locally
+
+Just use the Run menu inside Visual Studio Code:
+
+![wollok-linter](https://user-images.githubusercontent.com/4549002/130336760-84120011-83d8-43b2-beeb-b41833ab9420.gif)
 
