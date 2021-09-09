@@ -17,7 +17,7 @@ Now you have to associate wollok-ts as a local library for wollok-linter. Assumi
 You can run a bash script:
 
 ```bash
-wollok-linter > linkWollokTs.sh ../wollok-ts
+wollok-linter$ linkWollokTs.sh ../wollok-ts
 ```
 
 It will
@@ -31,7 +31,7 @@ It will
 As soon as you change your wollok-ts files, you want this change to be reflected on wollok-linter. Then you only have to run
 
 ```bash
-wollok-ts > yalc push
+wollok-ts$ yalc push
 ```
 
 As a result, it will update the library in the yalc store and it will be used by the wollok-linter as expected.
