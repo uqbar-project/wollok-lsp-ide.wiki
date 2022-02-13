@@ -1,14 +1,17 @@
-## First time process
 
-### Clone wollok-ts
+# Clone wollok-ts
 
-You must clone wollok-ts project in a desired folder. After any change you must build the project locally by running:
+You must clone wollok-ts project in a desired folder. 
+
+# Working in wollok-ts project
+
+After any change you must build the project locally by running:
 
 ```bash
 npm run build
 ```
 
-### Wollok Linter
+# Wollok Linter
 
 After any change in wollok-ts project, you just have to manually re-add it as a dependency:
 
