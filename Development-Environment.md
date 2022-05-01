@@ -54,6 +54,8 @@ Now using node v15.4.0 (npm v7.0.15)
 
 ```bash
 npm i
+npm run compile # needed before tests
+npm t
 ```
 
 ## Running linter locally
