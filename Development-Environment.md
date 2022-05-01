@@ -18,7 +18,7 @@ Must confirm which of these extension should we use:
 
 Must confirm if we should add Prettier as a formatter for VSCode:
 
-- Prettier - Code Formatter, Prettier
+- (Optional, not needed) Prettier - Code Formatter, Prettier
 - Prettier ESLint, Rebecca Vest
 
 Additional extensions recommended:
