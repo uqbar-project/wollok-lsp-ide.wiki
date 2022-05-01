@@ -6,7 +6,7 @@
 [**Visual Studio Code (most recent version)**](https://code.visualstudio.com/) with these extensions
 
 - Auto Import, steoates
-- ESLint, Dirk Baeumer
+- ESLint, Microsoft
 - Import Cost, Wix
 - Move TS, tnrich
 
