@@ -1,19 +1,23 @@
 
 # Clone wollok-ts
 
-You must clone wollok-ts project in a desired folder. 
+You must clone [Wollok TS](https://github.com/uqbar-project/wollok-ts) project in a desired folder. **Follow README instructions**.
 
 # Working in wollok-ts project
 
-After any change you must build the project locally by running:
+Replace that repository as `wollok-ts` dependency:
+
+```bash
+npm install <PATH-TO-WOLLOK-TS-LOCAL-REPOSITORY>
+```
+
+Remember that after any change in Wollok TS project, you must re-build that project locally by running:
 
 ```bash
 npm run build
 ```
 
-# Wollok Linter
-
-After any change in wollok-ts project, you just have to manually re-add it as a dependency:
+And re-add it as a dependency:
 
 ```bash
 npm i
