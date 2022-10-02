@@ -35,3 +35,7 @@ We are developing the current tools:
 
 - [Validator](../Validator)
 - Autocomplete (TODO: create wiki page)
+
+## Deployment
+
+See [Package and Deploy](../Package-and-Deploy) section.
