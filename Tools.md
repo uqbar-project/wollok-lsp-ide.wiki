@@ -20,6 +20,9 @@ You can search by `Wollok`:
 You can open a **Wollok terminal** (or [REPL](https://es.wikipedia.org/wiki/REPL)) and evaluate expressions in a session.
 
 
+https://user-images.githubusercontent.com/4098184/226200946-20c11dc0-8ac1-40ee-baec-38048b4b5e99.mp4
+
+
 
 For more information see https://github.com/uqbar-project/wollok-ts-cli.
 
