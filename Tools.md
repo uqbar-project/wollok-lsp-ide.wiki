@@ -48,9 +48,10 @@ https://user-images.githubusercontent.com/4098184/226200173-8e8890a0-8b67-422d-b
 
 https://user-images.githubusercontent.com/4098184/226200188-b88b5a56-a190-4854-b684-026cc65e2180.mov
 
-
-
 ### Running Wollok programs
+
+
+
 
 
 # IDE
@@ -76,5 +77,13 @@ All validations are visible in the text editor and the `Problems` panel.
 
 ### Overview
 https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-91d0-3118705b28f6.mp4
+
+
+
+## Autocomplete
+
+Using the shortcut `Ctrl + Space` on the Editor you can access some autocompletion options.
+
+https://user-images.githubusercontent.com/4098184/226203965-bb953b77-2a02-4c23-96f8-a1cb29c36497.mov
 
 
