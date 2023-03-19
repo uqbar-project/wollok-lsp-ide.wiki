@@ -68,12 +68,13 @@ Different ways of navigating code
 - Document symbols, which can be navigated by
   - Triggering the document symbol search (`Ctrl+Shift+O`)
   - Navigating the document outline `Ctrol+Shift+P` + 'View: Focus on Outline view'. More on outline view [here](https://code.visualstudio.com/docs/getstarted/userinterface#_outline-view)
-  - Navigating the symbol tree
-
 ![image](https://user-images.githubusercontent.com/18614957/226203330-4b622bf6-d8c8-4cd4-8127-21313ee43590.png)
 
+  - Navigating the symbol tree
+- Workspace symbols (triggered by `Ctrl+T`)
+- Go to definition: `Ctrl+Click` on any symbol will take you to its definition or list all the places where it was defined
 
-
+### Overview
 https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-91d0-3118705b28f6.mp4
 
 
