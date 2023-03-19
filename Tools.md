@@ -88,3 +88,27 @@ Using the shortcut `Ctrl + Space` on the Editor you can access some auto-complet
 https://user-images.githubusercontent.com/4098184/226203965-bb953b77-2a02-4c23-96f8-a1cb29c36497.mov
 
 
+
+# TODO
+
+List what we want but do not have yet. 🏃 
+
+We accept Pull Requests! :octocat: 
+
+- Develop Quick fixes & Refactors
+- Develop a formatter (based on AST)
+- Develop a [Debugger](https://code.visualstudio.com/api/extension-guides/debugger-extension)
+- Develop a Type system
+
+And less priority:
+
+- Develop a Static Diagram view
+- Integrate VSCode [Test Runner Tool](https://code.visualstudio.com/api/extension-guides/testing)
+- Enhance validation messages: data interpolation, a better explanation of what's going on and how can you solve it, etc.
+- Enhance autocomplete tool (connect with the type system and WollokDOC)
+- Develop a [Snippet extension](https://code.visualstudio.com/api/language-extensions/snippet-guide)
+
+## Work in progress (WIP)
+
+- Develop a [new highlighter based on AST](https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide)
+
