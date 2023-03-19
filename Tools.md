@@ -64,7 +64,7 @@ All validations are visible in the text editor and the `Problems` panel.
 
 
 ## Navigation
-Different ways of navigating code
+### Ways of navigating code
 - Document symbols, which can be navigated by
   - Triggering the document symbol search (`Ctrl+Shift+O`)
   - Navigating the document outline `Ctrol+Shift+P` + 'View: Focus on Outline view'. More on outline view [here](https://code.visualstudio.com/docs/getstarted/userinterface#_outline-view)
