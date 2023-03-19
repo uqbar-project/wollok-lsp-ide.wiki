@@ -50,9 +50,10 @@ https://user-images.githubusercontent.com/4098184/226200188-b88b5a56-a190-4854-b
 
 ### Running Wollok programs
 
+Analogous to tests, you can run Wollok programs, including Wollok Game 🕹️.
 
 
-
+https://user-images.githubusercontent.com/4098184/226204182-20441736-4873-4d19-b90c-7f901fe6f0ed.mp4
 
 # IDE
 
@@ -82,7 +83,7 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 
 ## Autocomplete
 
-Using the shortcut `Ctrl + Space` on the Editor you can access some autocompletion options.
+Using the shortcut `Ctrl + Space` on the Editor you can access some auto-completion options.
 
 https://user-images.githubusercontent.com/4098184/226203965-bb953b77-2a02-4c23-96f8-a1cb29c36497.mov
 
