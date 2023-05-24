@@ -96,9 +96,8 @@ List what we want but do not have yet. 🏃
 We accept Pull Requests! :octocat: 
 
 - Develop Quick fixes & Refactors
-- Develop a formatter (based on AST)
+- Develop a Formatter (based on AST)
 - Develop a [Debugger](https://code.visualstudio.com/api/extension-guides/debugger-extension)
-- Develop a Type system
 
 And less priority:
 
@@ -111,4 +110,5 @@ And less priority:
 ## Work in progress (WIP)
 
 - Develop a [new highlighter based on AST](https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide)
+- Develop a [Type system](https://github.com/uqbar-project/wollok-ts/tree/type-system)
 
