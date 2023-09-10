@@ -7,7 +7,7 @@ For contribute to this project and setup your environment, see [Development envi
 
 ## Architecture
 
-This project use [Wollok TS](https://github.com/uqbar-project/wollok-ts) implementation as backend, see [Linking Wollok TS](../Linking-Wollok-TS) section for more details.
+This project use [Wollok TS](https://github.com/uqbar-project/wollok-ts) implementation as backend, see [Linking Wollok TS](./Linking-Wollok-TS) section for more details.
 
 
 ### Files Structure
