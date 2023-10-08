@@ -35,5 +35,29 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 
 ## Deploy
 
+### Create new release in Github
 
-### Create a new release in Github
+- Go to [releases page in Github](https://github.com/uqbar-project/wollok-lsp-ide/releases) for this repository.
+- Draft a new release
+- Target: `master`
+- Create a custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.1.0` > Create tag on publish
+- Name the release X.Y.Z (same convention as before)
+
+![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/f5e1df8e-0320-4247-83d2-7e2ed1db805c)
+
+- In the description, you should put 1. Wollok TS version and 2. Change log
+
+![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/a26d0030-b7b5-4b43-9546-efd4a73a2e58)
+
+- Keep `Set as a pre-release` unchecked
+- Keep `Set as the latest release` checked
+
+### Upload executable files
+
+You must go to `<project folder>/` and upload VSIX file to the release in Github:
+
+![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/32ba2c77-e989-4646-a718-70e83953c725)
+
+(see the `Attach files by ...` link)
+
+- Hit the `Publish release` button
