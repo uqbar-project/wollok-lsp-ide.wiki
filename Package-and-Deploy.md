@@ -1,17 +1,11 @@
 All information is available in VSCode documentation: https://code.visualstudio.com/api/working-with-extensions/publishing-extension
 
-For both, package and publish, you will need `vsce`:
-
-```bash
-npm install -g vsce
-```
-
 ## Package
 
 To generate a package with the current version of the project, you have to run the next command on project root folder:
 
 ```bash
-vsce package
+npm run package
 ```
 
 This will generate a `wollok-lsp-ide-x.y.z.vsix` file on the same folder.
