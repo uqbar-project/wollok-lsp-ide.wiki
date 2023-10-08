@@ -61,3 +61,12 @@ You must go to `<project folder>/` and upload VSIX file to the release in Github
 (see the `Attach files by ...` link)
 
 - Hit the `Publish release` button
+
+### Deploying to Marketplace
+
+Make sure you have an Azure account on behalf of Uqbar publisher. Then, you must have a token (if you don´t remember it, you can regenerate it). Then, you can do the following:
+
+```bash
+vsce publish
+```
+
