@@ -70,3 +70,14 @@ Make sure you have an Azure account on behalf of Uqbar publisher. Then, you must
 vsce publish
 ```
 
+The first time we had to create a new extension. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)):
+
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/3314f616-f067-4064-bde5-8b6eeff6bc97)
+
+- select Visual Studio Code
+- attach VSIX file
+- click on Upload
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/668c21c5-01c8-4a37-a40d-8de3dabd4e5a)
+
