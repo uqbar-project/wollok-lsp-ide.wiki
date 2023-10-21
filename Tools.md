@@ -83,9 +83,10 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 
 ## Autocomplete
 
-Using the shortcut `Ctrl + Space` on the Editor you can access some auto-completion options.
+Using the shortcut `Ctrl + Space` on the Editor you can access some auto-completion options. Once you select an autocomplete option, you can move using Tab key and complete every placeholder.
 
-https://user-images.githubusercontent.com/4098184/226203965-bb953b77-2a02-4c23-96f8-a1cb29c36497.mov
+
+![autocomplete simple](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/82d8e925-3f08-40d4-8f9d-8f757c6952a5)
 
 
 
