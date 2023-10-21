@@ -64,8 +64,8 @@ All validations are visible in the text editor and the `Problems` panel.
 ![image](https://user-images.githubusercontent.com/4098184/226191755-fe48abb9-6bbd-49dd-b939-ae4c93ec5fbc.png)
 
 
-
 ## Navigation
+
 ### Ways of navigating code
 - Document symbols, which can be navigated by
   - Triggering the document symbol search (`Ctrl+Shift+O`)
@@ -86,7 +86,11 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 Using the shortcut `Ctrl + Space` on the Editor you can access some auto-completion options. Once you select an autocomplete option, you can move using Tab key and complete every placeholder.
 
 
-![autocomplete simple](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/82d8e925-3f08-40d4-8f9d-8f757c6952a5)
+
+https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/0b9918c5-ef0d-445a-806e-806505162d32
+
+
+
 
 
 
