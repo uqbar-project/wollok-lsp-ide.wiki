@@ -85,13 +85,13 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 
 Using the shortcut `Ctrl + Space` on the Editor you can access some auto-completion options. Once you select an autocomplete option, you can move using Tab key and complete every placeholder.
 
-
-
 https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/0b9918c5-ef0d-445a-806e-806505162d32
 
+It also works for message autocompletion when you write a `.` character:
 
+https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/0ad645b5-569a-4b3b-9427-2c2e359d1843
 
-
+Autocomplete tools works for describe, tests, object, classes, imports, class initializers, etc. Try it!
 
 
 # TODO
