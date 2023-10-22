@@ -81,7 +81,8 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 
 ## Dynamic Diagram
 
-https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/f2c99dd2-9b73-41ef-a311-a928bb9f7809
+
+https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/55601f18-4d00-4f66-87dc-b7a7379083c8
 
 Every time you start a REPL session it will activate the Dynamic Diagram: it will show objects references. 
 
