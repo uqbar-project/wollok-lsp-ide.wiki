@@ -92,6 +92,9 @@ Objects can be
 1. pinned: layout is not fully recreated, so its faster but you have to manually locate them
 2. or free: objects are relocated when a change is made to best fit the screen
 
+
+https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/af8201cc-e4db-419b-8eb7-37d9e079dae9
+
 Further configurations include:
 
 - opening light mode/dark mode by default
