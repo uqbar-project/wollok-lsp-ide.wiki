@@ -5,7 +5,7 @@ Welcome to the tour of the Wollok LSP IDE's features.
 
 ## Execute Wollok
 
-You can execute Wollok code using [Wollok-CLI](https://github.com/uqbar-project/wollok-ts-cli).
+You can execute Wollok code using [Wollok-CLI](https://github.com/uqbar-project/wollok-ts-cli/releases/latest).
 
 ### Play with objects in the REPL
 
