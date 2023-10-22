@@ -89,16 +89,17 @@ Every time you start a REPL session it will activate the Dynamic Diagram: it wil
 - Built-in objects (strings, numbers, dates, in general: library definitions) appear in one color, and there's another color for custom definitions (the one that you code)
 - Root references have a thicker line (eg: `seed` and `pepita`) 
 
-> What about the pin option?
+### Pin objects
 
 Objects can be
 1. pinned: layout is not fully recreated, so its faster but you have to manually locate them
 2. or free: objects are relocated when a change is made to best fit the screen
 
-
 https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/af8201cc-e4db-419b-8eb7-37d9e079dae9
 
-Further configurations include:
+### Further configurations
+
+You can configure dynamic diagram options in Settings:
 
 - opening light mode/dark mode by default
 - whether dynamic diagram should be activated when starting a REPL session
