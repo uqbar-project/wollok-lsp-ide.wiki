@@ -84,7 +84,10 @@ https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-
 
 https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/55601f18-4d00-4f66-87dc-b7a7379083c8
 
-Every time you start a REPL session it will activate the Dynamic Diagram: it will show objects references. 
+Every time you start a REPL session it will activate the Dynamic Diagram: it will show objects references.
+
+- Built-in objects (strings, numbers, dates, in general: library definitions) appear in one color, and there's another color for custom definitions (the one that you code)
+- Root references have a thicker line (eg: `seed` and `pepita`) 
 
 > What about the pin option?
 
