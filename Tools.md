@@ -79,6 +79,25 @@ All validations are visible in the text editor and the `Problems` panel.
 ### Overview
 https://user-images.githubusercontent.com/18614957/226201053-60a4a336-c615-4de2-91d0-3118705b28f6.mp4
 
+## Dynamic Diagram
+
+https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/f2c99dd2-9b73-41ef-a311-a928bb9f7809
+
+Every time you start a REPL session it will activate the Dynamic Diagram: it will show objects references. 
+
+> What about the pin option?
+
+Objects can be
+1. pinned: layout is not fully recreated, so its faster but you have to manually locate them
+2. or free: objects are relocated when a change is made to best fit the screen
+
+Further configurations include:
+
+- opening light mode/dark mode by default
+- whether dynamic diagram should be activated when starting a REPL session
+- and whether dynamic diagram should open in an external browser or inside Wollok LSP IDE (the default choice).
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/0ace914d-8f41-4f5f-8e9b-f421f32a82b9)
 
 
 ## Autocomplete
