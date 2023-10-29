@@ -43,11 +43,10 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 
 Configure it:
 
-- Target: `master`
-- Create a custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.1.0` > Create tag on publish
+- Edit the custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.1.0` > Create tag on publish
 - Name the release X.Y.Z (same convention as before)
 
-![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/f5e1df8e-0320-4247-83d2-7e2ed1db805c)
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/78eae00d-7508-48e4-a8b7-ef059bd052a5)
 
 - In the description, you should put 1. Wollok TS version and udpate/sanitize the 2. Change log
 
