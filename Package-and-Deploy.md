@@ -39,7 +39,7 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 - Go to [releases page in Github](https://github.com/uqbar-project/wollok-lsp-ide/releases) for this repository.
 - Select the `Draft` release and edit it
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/f03d6d03-3077-458f-9c3e-c80420c39054)
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/4dd326b2-8184-4c03-b78a-1760aa006700)
 
 Configure it:
 
