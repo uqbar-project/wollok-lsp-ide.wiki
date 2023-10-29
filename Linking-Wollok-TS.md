@@ -13,7 +13,7 @@ npm install <PATH-TO-WOLLOK-TS-LOCAL-REPOSITORY>
 
 You should see the change reflected in `package.json`:
 
-```json
+```js
 "dependencies": {
   "wollok-ts": "file:../wollok-ts" // it depends on the folder you installed wollok-ts
 },
