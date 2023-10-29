@@ -49,11 +49,9 @@ Configure it:
 ![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/78eae00d-7508-48e4-a8b7-ef059bd052a5)
 
 - In the description, you should put 1. Wollok TS version and udpate/sanitize the 2. Change log
-
-![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/a26d0030-b7b5-4b43-9546-efd4a73a2e58)
-
 - Keep `Set as a pre-release` unchecked
 - Keep `Set as the latest release` checked
+- Once you finished, click on the `Update release` button
 
 ### Deploying to Marketplace
 
