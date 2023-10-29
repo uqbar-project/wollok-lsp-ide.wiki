@@ -40,4 +40,4 @@ We are developing the current tools:
 
 ## Deployment
 
-See [Package and Deploy](../Package-and-Deploy) section.
+See [Package and Deploy](./Package-and-Deploy) section.
