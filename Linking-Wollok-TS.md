@@ -11,6 +11,14 @@ Replace that repository as `wollok-ts` dependency:
 npm install <PATH-TO-WOLLOK-TS-LOCAL-REPOSITORY>
 ```
 
+You should see the change reflected in `package.json`:
+
+```json
+"dependencies": {
+  "wollok-ts": "file:../wollok-ts" // it depends on the folder you installed wollok-ts
+},
+```
+
 Remember that after any change in Wollok TS project, you must re-build that project locally by running:
 
 ```bash
