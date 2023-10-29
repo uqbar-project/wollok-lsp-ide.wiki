@@ -2,7 +2,7 @@ Welcome to the wiki!
 
 ## Development environment
 
-For contribute to this project and setup your environment, see [Development environment](../Development-Environment) section.
+To contribute to this project and setup your environment, see [Development environment](../Development-Environment) section.
 
 
 ## Architecture
