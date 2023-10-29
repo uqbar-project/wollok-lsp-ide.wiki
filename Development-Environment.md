@@ -54,7 +54,7 @@ npm run compile # needed before tests
 npm test
 ```
 
-## Running linter locally
+## Running LSP IDE locally
 
 Just use the Run menu inside Visual Studio Code (Ctrl + F5):
 
