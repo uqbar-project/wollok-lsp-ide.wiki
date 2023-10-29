@@ -56,7 +56,7 @@ npm test
 
 ## Running LSP IDE locally
 
-Just use the Run menu inside Visual Studio Code (Ctrl + F5):
+Inside Visual Studio Code, go to Run menu > Start Debugging (F5), or Run without debugging:
 
 ![wollok-lsp-ide](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/94bc8629-8006-467f-acad-a07bc0bf8a9a)
 
