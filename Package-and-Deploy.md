@@ -17,7 +17,6 @@ Remember to follow [semantic versioning](https://semver.org/). Then **push it to
 To generate a package with the current version of the project, you have to run the next command on project root folder:
 
 ```bash
-npm run compile
 npm run package
 ```
 
@@ -38,40 +37,40 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 ### Create new release in Github
 
 - Go to [releases page in Github](https://github.com/uqbar-project/wollok-lsp-ide/releases) for this repository.
-- Draft a new release
+- Select the `Draft` release and edit it
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/f03d6d03-3077-458f-9c3e-c80420c39054)
+
+Configure it:
+
 - Target: `master`
 - Create a custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.1.0` > Create tag on publish
 - Name the release X.Y.Z (same convention as before)
 
 ![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/f5e1df8e-0320-4247-83d2-7e2ed1db805c)
 
-- In the description, you should put 1. Wollok TS version and 2. Change log
+- In the description, you should put 1. Wollok TS version and udpate/sanitize the 2. Change log
 
 ![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/a26d0030-b7b5-4b43-9546-efd4a73a2e58)
 
 - Keep `Set as a pre-release` unchecked
 - Keep `Set as the latest release` checked
 
-### Upload executable files
-
-You must go to `<project folder>/` and upload VSIX file to the release in Github:
-
-![image](https://github.com/uqbar-project/wollok-ts-cli/assets/4549002/32ba2c77-e989-4646-a718-70e83953c725)
-
-(see the `Attach files by ...` link)
-
-- Hit the `Publish release` button
-
 ### Deploying to Marketplace
 
-Make sure you have an Azure account on behalf of Uqbar publisher. Then, you must have a token (if you don´t remember it, you can regenerate it). Then, you can do the following:
+In your local environment, open a new Terminal (Git Bash/Bash/zsh) and run:
 
 ```bash
-vsce publish
+./script/publish.sh x.y.z
 ```
 
-The first time we had to create a new extension. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)):
+where x.y.z must match the current version.
 
+Make sure you have an Azure account on behalf of Uqbar publisher. As a pre-requisite, you must have a token (if you don´t remember it, you can regenerate it). You may need a previous `vsce login` command (if `vsce` is not recognized you can install it via `npm i -g vsce`).
+
+### Manual upload
+
+Download VSIX file from the releases page. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)):
 
 ![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/3314f616-f067-4064-bde5-8b6eeff6bc97)
 
@@ -80,4 +79,3 @@ The first time we had to create a new extension. Go to [this URL](https://market
 - click on Upload
 
 ![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/668c21c5-01c8-4a37-a40d-8de3dabd4e5a)
-
