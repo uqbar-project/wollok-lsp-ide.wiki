@@ -35,8 +35,8 @@ This project use [Wollok TS](https://github.com/uqbar-project/wollok-ts) impleme
 
 We are developing the current tools:
 
-- [Validator](../Validator)
-- Autocomplete (TODO: create wiki page)
+- [Validator](./Validator)
+- [Autocomplete](./Autocomplete)
 
 ## Deployment
 
