@@ -23,13 +23,17 @@ Additional recommended extensions:
 
 ## Node
 
-- [node](https://nodejs.org/es/)
+- [node](https://nodejs.org/)
 - [nvm - node version manager](https://github.com/nvm-sh/nvm)
 
 Make sure you are using the right version of node by running this command:
 
 ```bash
 nvm use
+
+# and if you need to install a specific version
+nvm ls
+nvm install xxxxx # xxxxx is a node version, like lts-hydrogen
 ```
 
 This should show something like:
