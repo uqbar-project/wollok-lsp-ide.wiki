@@ -58,4 +58,5 @@ npm test
 
 Just use the Run menu inside Visual Studio Code (Ctrl + F5):
 
-![wollok-linter](https://user-images.githubusercontent.com/4549002/130336760-84120011-83d8-43b2-beeb-b41833ab9420.gif)
+![wollok-lsp-ide](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/94bc8629-8006-467f-acad-a07bc0bf8a9a)
+
