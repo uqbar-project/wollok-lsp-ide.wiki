@@ -22,9 +22,11 @@ This project use [Wollok TS](https://github.com/uqbar-project/wollok-ts) impleme
 ├── package.json // The extension manifest.
 └── server // Language Server
     └── src
-    │   ├── linter.ts // Core tools file
-    │   ├── reporter.ts // Validations reporter tool
-    │   ├── autocomplete.ts // Autocomplete tool
+    │   ├── test // Mocha tests for autocomplete, validator, etc.
+    │   ├── functionalities
+    │   |    ├── autocomplete // Autocomplete folder
+    |   |    ├── code-lens.ts // Code lens tool
+    |   |    ├── ...          // other tools
     │   └── server.ts // Language Server entry point
     └── package.json // Server package definition.
 ```
