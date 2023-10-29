@@ -58,5 +58,6 @@ npm test
 
 Inside Visual Studio Code, go to Run menu > Start Debugging (F5), or Run without debugging:
 
-![wollok-lsp-ide](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/94bc8629-8006-467f-acad-a07bc0bf8a9a)
+![wollok-lsp-ide](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/8e084d4c-f377-451a-a899-39d5b8a898af)
+
 
