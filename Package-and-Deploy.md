@@ -34,6 +34,11 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 
 ## Deploy
 
+### Pre-requisites
+
+- You need to change the version in `package.json`
+- You need to add changes for the new version in `CHANGELOG.md`
+
 ### Create new release in Github
 
 - Go to [releases page in Github](https://github.com/uqbar-project/wollok-lsp-ide/releases) for this repository.
@@ -62,6 +67,12 @@ In your local environment, open a new Terminal (Git Bash/Bash/zsh) and run:
 ```
 
 where x.y.z must match the current version.
+
+It will
+
+- check for existing x.y.z version in releases tag
+- check that `package.json` version should match the version you want to publish
+- and check the version is in the `CHANGELOG.md` file
 
 Make sure you have an Azure account on behalf of Uqbar publisher. As a pre-requisite, you must have a token (if you don´t remember it, you can regenerate it). You may need a previous `vsce login` command (if `vsce` is not recognized you can install it via `npm i -g vsce`).
 
