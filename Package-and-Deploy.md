@@ -6,8 +6,8 @@ Go to `package.json` file and change the version:
 
 ```json
 {
-  "name": "wollok-ts-cli",
-  "version": "0.0.5",
+  "name": "wollok-lsp-ide",
+  "version": "0.2.0",
 ```
 
 Remember to follow [semantic versioning](https://semver.org/). Then **push it to master branch**.
