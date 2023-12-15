@@ -1,18 +1,6 @@
 All information is available in VSCode documentation: https://code.visualstudio.com/api/working-with-extensions/publishing-extension
 
-## Upgrade version in package.json
-
-Go to `package.json` file and change the version:
-
-```json
-{
-  "name": "wollok-lsp-ide",
-  "version": "0.2.0",
-```
-
-Remember to follow [semantic versioning](https://semver.org/). Then **push it to master branch**.
-
-## Package
+## Package - for local testing
 
 To generate a package with the current version of the project, you have to run the next command on project root folder:
 
