@@ -39,7 +39,7 @@ Configure it:
 - Edit the custom tag, name it `vX.Y.Z` where X.Y.Z represent major.minor.patch part of the version. For example: `0.1.0` > Create tag on publish
 - Name the release X.Y.Z (same convention as before)
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/78eae00d-7508-48e4-a8b7-ef059bd052a5)
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/9f916103-88ce-4b05-95ce-3599687c3f61)
 
 - In the description, you should put 1. Wollok TS version and udpate/sanitize the 2. Change log
 - Keep `Set as a pre-release` unchecked
@@ -51,7 +51,7 @@ Configure it:
 In your local environment, open a new Terminal (Git Bash/Bash/zsh) and run:
 
 ```bash
-./script/publish.sh x.y.z
+./scripts/publish.sh x.y.z
 ```
 
 where x.y.z must match the current version.
