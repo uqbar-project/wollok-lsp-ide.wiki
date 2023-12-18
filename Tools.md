@@ -128,7 +128,6 @@ List what we want but do not have yet. 🏃
 We accept Pull Requests! :octocat: 
 
 - Develop Quick fixes & Refactors
-- Develop a Formatter (based on AST)
 - Develop a [Debugger](https://code.visualstudio.com/api/extension-guides/debugger-extension)
 
 And less priority:
@@ -143,4 +142,6 @@ And less priority:
 
 - Develop a [new highlighter based on AST](https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide)
 - Develop a [Type system](https://github.com/uqbar-project/wollok-ts/tree/type-system)
+- Develop a [Rename refactor](https://github.com/uqbar-project/wollok-lsp-ide/pull/127)
+- Develop a [Formatter](https://github.com/uqbar-project/wollok-lsp-ide/pull/117) (based on AST) 
 
