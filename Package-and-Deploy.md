@@ -61,10 +61,18 @@ It will
 - check for existing x.y.z version in releases tag
 - check that `package.json` version should match the version you want to publish
 - and check the version is in the `CHANGELOG.md` file
+- you must enter the Personal Access Token (PAT) in Azure.
 
 > If you need to bypass any of these validations, edit `publish.sh` but bear in mind they avoid common mistakes we do while publishing releases.
 
 Make sure you have an Azure account on behalf of Uqbar publisher. As a pre-requisite, you must have a token (if you don´t remember it, you can regenerate it). You may need a previous `vsce login` command (if `vsce` is not recognized you can install it via `npm i -g vsce`).
+
+### Personal Access Token generation
+
+If you enter [Azure DevOps page](https://dev.azure.com/uqbar/_usersSettings/tokens) you can regenerate the Personal Access Token for Uqbar. Once you generate the token, copy and save it safely because you will no longer able to see it.
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/5579ca1a-e939-4839-84a9-0569bb4b9260)
+
 
 ### Manual upload
 
