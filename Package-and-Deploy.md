@@ -76,7 +76,7 @@ If you enter [Azure DevOps page](https://dev.azure.com/uqbar/_usersSettings/toke
 
 ### Manually create first upload
 
-Download VSIX file from the releases page. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)). For the first time, you should click on `Publish new extension`
+Download VSIX file from the releases page. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)). For the first time, you should click on `New extension`
 
 ![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/3314f616-f067-4064-bde5-8b6eeff6bc97)
 
