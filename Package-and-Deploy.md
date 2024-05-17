@@ -76,24 +76,23 @@ If you enter [Azure DevOps page](https://dev.azure.com/uqbar/_usersSettings/toke
 
 ### Manually create first upload
 
-Download VSIX file from the releases page. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)). For the first time, you should click on `New extension`
+Download VSIX file from the releases page. Go to [this URL](https://marketplace.visualstudio.com/manage/publishers/uqbar) (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com)). For the first time, 
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/3314f616-f067-4064-bde5-8b6eeff6bc97)
-
+- you should click on `New extension`
 - select Visual Studio Code
 - attach VSIX file
 - click on Upload
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/668c21c5-01c8-4a37-a40d-8de3dabd4e5a)
+![publishNewExtensionMarketplace](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/457f9df6-a09f-400a-8481-359076bf3a04)
 
 ### Manually install a new version
 
-If you want to publish a new version of an existing extension, click on `...` at the right of the extension opening a contextual menu
+If you want to publish a new version of an existing extension, 
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/601debac-01b1-40cf-a836-326d0c070e28)
-
+- click on `...` at the right of the extension opening a contextual menu
 - then click on `Update`,
 - attach VSIX file
 - click on Upload
 
-![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/668c21c5-01c8-4a37-a40d-8de3dabd4e5a)
+![publishingMarketplace3](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/c702f7b4-63be-4af7-a445-90d634685847)
+
