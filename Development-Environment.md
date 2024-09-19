@@ -1,47 +1,13 @@
 
-# Base development environment
+## Required skills
 
-## IDE
+- **Typescript**: Intermediate
+- **NPM**: Basic - install, run commands
+- **Bash / Git Bash**: Basic - run commands
 
-[**Visual Studio Code (most recent version)**](https://code.visualstudio.com/) with these extensions
+## Base development environment
 
-- Auto Import, steoates
-- ESLint, Microsoft
-- Import Cost, Wix
-- Move TS, tnrich
-
-Must confirm if we should add Prettier as a formatter for VSCode:
-
-- (Optional, not needed) Prettier - Code Formatter, Prettier
-- Prettier ESLint, Rebecca Vest
-
-Additional recommended extensions:
-
-- GitLens - Git supercharged, Eric Amodio
-- Git History, Don Jayamanne
-- Git Graph, mhutchie
-
-## Node
-
-- [node](https://nodejs.org/)
-- [nvm - node version manager](https://github.com/nvm-sh/nvm)
-
-Make sure you are using the right version of node by running this command:
-
-```bash
-nvm use
-
-# and if you need to install a specific version
-nvm ls
-nvm install xxxxx # xxxxx is a node version, like lts-hydrogen
-```
-
-This should show something like:
-
-```bash
-Found '/home/.../wollok-linter/.nvmrc' with version <vXX.YY.ZZ>
-Now using node vXX.YY.ZZ
-```
+Take a look at [this page](https://uqbar-project.github.io/wollok-ts/pages/How-To-Contribute/Developer-environment.html) in order to install the required components for developing Wollok.
 
 ## Project
 
@@ -60,4 +26,7 @@ Inside Visual Studio Code, go to Run menu > Start Debugging (F5), or Run without
 
 ![wollok-lsp-ide](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/8e084d4c-f377-451a-a899-39d5b8a898af)
 
+## We, the People
+
+If you need some human interaction, you're always welcome at [our Discord channel](https://discord.gg/Nv72jnTR). We also have [a list of first good issues](https://github.com/uqbar-project/wollok-lsp-ide/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) you can take a look and ask for help to get more information.
 
