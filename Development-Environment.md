@@ -9,15 +9,16 @@
 
 Take a look at [this page](https://uqbar-project.github.io/wollok-ts/pages/How-To-Contribute/Developer-environment.html) in order to install the required components for developing Wollok.
 
+Additionally, this project uses _yarn_ as it's package manager, here are the [installation instructions](https://yarnpkg.com/getting-started/install)
+
 ## Project
 
 - Clone this repo locally
 - Go to root folder and download dependencies
 
 ```bash
-npm install
-npm run compile # needed before tests
-npm test
+yarn
+yarn test
 ```
 
 ## Running LSP IDE locally
