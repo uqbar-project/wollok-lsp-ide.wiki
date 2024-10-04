@@ -8,7 +8,7 @@ You must clone [Wollok TS](https://github.com/uqbar-project/wollok-ts) project i
 Replace that repository as `wollok-ts` dependency:
 
 ```bash
-npm install <PATH-TO-WOLLOK-TS-LOCAL-REPOSITORY>
+yarn add <PATH-TO-WOLLOK-TS-LOCAL-REPOSITORY>
 ```
 
 You should see the change reflected in `package.json`:
@@ -28,7 +28,7 @@ npm run build
 And re-add it as a dependency:
 
 ```bash
-npm i
+yarn
 ```
 
 Be careful about relative imports in wollok-ts.
