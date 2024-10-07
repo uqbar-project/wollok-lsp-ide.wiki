@@ -96,3 +96,8 @@ If you want to publish a new version of an existing extension,
 
 ![publishingMarketplace3](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/c702f7b4-63be-4af7-a445-90d634685847)
 
+### Deploying to Open VSX
+
+We also deploy our .vsix file in https://open-vsx.org/extension/uqbar/wollok-lsp-ide
+
+In order to update the file, you can go to `uqbar` namespace in open-vsx. Follow instructions in [this page](https://github.com/EclipseFdn/open-vsx.org/wiki/Publishing-Extensions).
