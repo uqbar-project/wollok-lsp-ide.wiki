@@ -66,7 +66,7 @@ It will
 
 > If you need to bypass any of these validations, edit `publish.sh` but bear in mind they avoid common mistakes we do while publishing releases.
 
-Make sure you have an Azure account on behalf of Uqbar publisher. As a pre-requisite, you must have a token (if you don´t remember it, you can regenerate it). You may need a previous `vsce login` command (if `vsce` is not recognized you can install it via `npm i -g vsce`).
+Make sure you have an Azure account on behalf of Uqbar publisher. As a pre-requisite, you must have a token (if you don´t remember it, you can regenerate it). You may need a previous `vsce login` command (if `vsce` is not recognized you can install it via `yarn install -g vsce`).
 
 ### Personal Access Token generation
 
