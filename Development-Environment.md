@@ -2,7 +2,7 @@
 ## Required skills
 
 - **Typescript**: Intermediate
-- **NPM**: Basic - install, run commands
+- **yarn**: Basic - install, run commands
 - **Bash / Git Bash**: Basic - run commands
 
 ## Base development environment
@@ -20,6 +20,16 @@ Additionally, this project uses _yarn_ as it's package manager, here are the [in
 yarn
 yarn test
 ```
+
+## Tests
+
+We have several way to run different kind of tests:
+
+- `yarn test`-> runs all tests (unit & e2e tests)
+- `yarn test:e2e` -> runs all e2e tests. It downloads VSC and runs autocompletion, diagnostics, etc. It's slow.
+- `yarn test:unit` -> runs only unit tests. Faster but it does not cover all components.
+
+If you want to run the client test, you can either execute `yarn workspace wollok-lsp-client test` or just a `yarn test` in `client` folder.
 
 ## Running LSP IDE locally
 
