@@ -26,7 +26,7 @@ Wollok LSP should be running in your VSCode, open a Wollok file and test it!
 
 - You need to check the new version number in `package.json`
 - You need to add changes for the new version in `CHANGELOG.md`
-- Emojis are useful to give a quick insight on what's accomplish: you can use VSCode extension :emoji: or https://emojidb.org/coverage-emojis
+- Emojis are useful to give a quick insight on what's accomplished: you can use VSCode extension :emoji: or https://emojidb.org/coverage-emojis
 
 ### Create new release in Github
 
